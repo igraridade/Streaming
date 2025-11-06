@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney+ - Quem está assistindo?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <header class="celular__cabeca">
+        <img src="img/logo-disney.png" alt="Logo Disney+" class="celular__logo">
+        <button class="celular__edit" id="abrirGerenciador">
+            <img src="img/edit.png" alt="Editar perfis">
+        </button>
+    </header>
+
+    <main class="escolha">
+        <h1 class="escolha__texto">Quem está assistindo?</h1>
+
+        <section class="escolha__perfil">
+            <ul class="escolha__lista">
+                <a href="principal.html">
+                    <li>
+                        <img src="img/perfil.png" alt="Perfil 1" class="perfil__foto">
+                        <p class="perfil__texto">Pedro</p>
+                    </li>
+                </a>
+
+                <a href="principal.html">
+                    <li>
+                        <img src="img/perfil.png" alt="Perfil 2" class="perfil__foto">
+                        <p class="perfil__texto">Maria</p>
+                    </li>
+                </a>
+
+                <a href="principal.html">
+                    <li>
+                        <img src="img/perfil.png" alt="Perfil 3" class="perfil__foto">
+                        <p class="perfil__texto">João</p>
+                    </li>
+                </a>
+
+                <a href="principal.html">
+                    <li>
+                        <img src="img/perfil.png" alt="Perfil 4" class="perfil__foto">
+                        <p class="perfil__texto">Ana</p>
+                    </li>
+                </a>
+
+                <a href="#">
+                    <li class="mais" id="adicionarPerfil">
+                        <img src="img/mais.png" alt="Adicionar perfil" class="perfil__foto">
+                        <p class="perfil__texto">Adicionar</p>
+                    </li>
+                </a>
+            </ul>
+        </section>
+
+        <button class="botao" id="btnGerenciar">Gerenciar Perfis</button>
+    </main>
+
+    <!-- MODAL GERENCIADOR -->
+    <div id="modalGerenciador" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Gerenciar Perfis</h2>
+                <button class="close-btn" id="fecharModal">&times;</button>
+            </div>
+
+            <div class="modal-body" id="perfilsGrid">
+                <div class="perfil-item">
+                    <img src="img/perfil.png" alt="Pedro">
+                    <div class="nome">Pedro</div>
+                    <div class="acao">
+                        <button class="btn-editar">Editar</button>
+                        <button class="btn-deletar">Deletar</button>
+                    </div>
+                </div>
+
+                <div class="perfil-item">
+                    <img src="img/perfil.png" alt="Maria">
+                    <div class="nome">Maria</div>
+                    <div class="acao">
+                        <button class="btn-editar">Editar</button>
+                        <button class="btn-deletar">Deletar</button>
+                    </div>
+                </div>
+
+                <div class="perfil-item">
+                    <img src="img/perfil.png" alt="João">
+                    <div class="nome">João</div>
+                    <div class="acao">
+                        <button class="btn-editar">Editar</button>
+                        <button class="btn-deletar">Deletar</button>
+                    </div>
+                </div>
+
+                <div class="perfil-item">
+                    <img src="img/perfil.png" alt="Ana">
+                    <div class="nome">Ana</div>
+                    <div class="acao">
+                        <button class="btn-editar">Editar</button>
+                        <button class="btn-deletar">Deletar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn-cancelar" id="btnCancelar">Cancelar</button>
+                <button class="btn-adicionar">Adicionar Perfil</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

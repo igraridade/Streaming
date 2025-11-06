@@ -1,0 +1,151 @@
+.celular__cabeca {
+    display: none;
+}
+
+@media(max-width: 768px) {
+    .celular__cabeca {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2em;
+    }
+
+    .celular__logo {
+        width: 130px;
+    }
+
+    .celular__edit {
+        width: 30px;
+        cursor: pointer;
+        transition: 300ms;
+    }
+
+    .celular__edit:hover {
+        opacity: 60%;
+        transform: scale(0.9);
+    }
+
+    .escolha__texto {
+        text-align: center;
+        font-size: 35px;
+        margin-top: 2em;
+    }
+
+    @keyframes slidein {
+        from {
+            margin-top: 50px;
+        }
+        to {
+            margin-top: 80px;
+        }
+    }
+
+    .escolha__lista {
+        flex-wrap: wrap;
+        margin: 3em 15px;
+        gap: 2em;
+    }
+
+    .perfil__foto {
+        width: 100px;
+    }
+
+    /* PÁGINA PRINCIPAL */
+    .container__logo {
+        display: none;
+    }
+
+    .nlogo {
+        display: flex;
+        width: 50px;
+        margin: 0 15px;
+    }
+
+    .cabecario {
+        width: 100%;
+    }
+
+    .cabecario__item {
+        margin: 0 5%;
+        font-size: 14px;
+    }
+
+    .mobile__sumir {
+        display: none;
+    }
+
+    .cabecario__lista {
+        margin: 0;
+        margin-left: 1em;
+    }
+
+    .container__titulo {
+        width: 75%;
+        margin: 160px 0 0 20px;
+    }
+
+    .container__lista {
+        overflow-x: scroll;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+    }
+
+    .container__lista::-webkit-scrollbar {
+        display: none;
+    }
+
+    .carrossel_item {
+        scroll-snap-align: start;
+    }
+
+    .container__video {
+        margin: 5px 0;
+    }
+
+    .cropped {
+        margin: 0;
+    }
+
+    .container__background {
+        background-image: linear-gradient(rgba(0,0,0,0.4), rgba(26, 29, 41, 1)), url(img/encanto-background-mobile.jpg);
+    }
+
+    .container__texto__mobile {
+        display: inline-block;
+        font-size: 16px;
+        margin: 20px 0 30px 20px;
+    }
+
+    .container__texto {
+        display: none;
+    }
+
+    .mais__info {
+        display: none;
+    }
+
+    .info {
+        width: 70px;
+        padding: 10px;
+    }
+
+    .container__botao {
+        margin: 120px 0 20px 20px;
+    }
+
+    .play {
+        margin: 0;
+    }
+
+    .filme5 {
+        width: 90%;
+    }
+
+    #btnleft {
+        display: none;
+    }
+
+    #btnright {
+        display: none;
+    }
+}

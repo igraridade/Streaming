@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney+ - Início</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <header class="cabecario">
+        <nav>
+            <ul class="cabecario__lista">
+                <li><img src="img/logo-disney.png" alt="Logo Disney+" class="container__logo"></li>
+                <li><img src="img/logo-disney-mobile.png" alt="Logo Disney+ Mobile" class="nlogo"></li>
+                <li class="cabecario__item"><a href="principal.html" class="cabecario__link">Início</a></li>
+                <li class="cabecario__item"><a href="busca.html" class="cabecario__link">Busca</a></li>
+                <li class="cabecario__item"><a href="minha-lista.html" class="cabecario__link">Minha Lista</a></li>
+                <li class="cabecario__item mobile__sumir"><a href="originais.html" class="cabecario__link">Originais</a></li>
+                <li class="cabecario__item mobile__sumir"><a href="filmes.html" class="cabecario__link">Filmes</a></li>
+                <li class="cabecario__item mobile__sumir"><a href="series.html" class="cabecario__link">Séries</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container__background">
+            <img src="img/titulo-encanto.png" alt="Encanto" class="container__titulo">
+
+            <p class="container__texto">
+                A mágica história da família Madrigal que vive<br class="mobile__sumir"> escondida nas montanhas da Colômbia, em uma casa<br class="mobile__sumir"> mágica em uma cidade vibrante.
+            </p>
+
+            <p class="container__texto__mobile">
+                A mágica história da família Madrigal<br> que vive em uma casa encantada.
+            </p>
+
+            <div class="container__botao">
+                <a href="filme1.html?id=encanto" class="botao__assistir">
+                    <img src="img/play.png" alt="Play" class="play">
+                    Assistir
+                </a>
+
+                <button class="botao__assistir info">
+                    <img src="img/info.png" alt="Info" class="play">
+                    <span class="mais__info">Mais informações</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: RECOMENDADOS -->
+        <section class="container">
+            <h2 class="container__texto">Recomendados para você</h2>
+
+            <div class="carrossel">
+                <button class="btnleft" data-carrossel="recomendados">
+                    <img src="img/seta-esquerda.png" alt="Seta esquerda" class="botao__seta">
+                </button>
+
+                <ul class="container__lista" data-lista="recomendados">
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=moana">
+                            <img src="img/thumb1.jpg" alt="Moana" class="cropped">
+                            <div class="desc">Moana</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=frozen">
+                            <img src="img/thumb2.jpg" alt="Frozen" class="cropped">
+                            <div class="desc">Frozen</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=luca">
+                            <img src="img/thumb3.jpg" alt="Luca" class="cropped">
+                            <div class="desc">Luca</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=soul">
+                            <img src="img/thumb4.jpg" alt="Soul" class="cropped">
+                            <div class="desc">Soul</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=raya">
+                            <img src="img/thumb5.jpg" alt="Raya" class="cropped">
+                            <div class="desc">Raya e o Último Dragão</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=coco">
+                            <img src="img/thumb6.jpg" alt="Viva" class="cropped">
+                            <div class="desc">Viva - A Vida é uma Festa</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=red">
+                            <img src="img/thumb7.jpg" alt="Red" class="cropped">
+                            <div class="desc">Red: Crescer é uma Fera</div>
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="btnright" data-carrossel="recomendados">
+                    <img src="img/seta-direita.png" alt="Seta direita" class="botao__seta">
+                </button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CLÁSSICOS DISNEY -->
+        <section class="container">
+            <h2 class="container__texto">Clássicos Disney</h2>
+
+            <div class="carrossel">
+                <button class="btnleft" data-carrossel="classicos">
+                    <img src="img/seta-esquerda.png" alt="Seta esquerda" class="botao__seta">
+                </button>
+
+                <ul class="container__lista" data-lista="classicos">
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=reileao">
+                            <img src="img/classico1.jpg" alt="Rei Leão" class="cropped">
+                            <div class="desc">O Rei Leão</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=aladdin">
+                            <img src="img/classico2.jpg" alt="Aladdin" class="cropped">
+                            <div class="desc">Aladdin</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=mulan">
+                            <img src="img/classico3.jpg" alt="Mulan" class="cropped">
+                            <div class="desc">Mulan</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=pocahontas">
+                            <img src="img/classico4.jpg" alt="Pocahontas" class="cropped">
+                            <div class="desc">Pocahontas</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=belfera">
+                            <img src="img/classico5.jpg" alt="Bela" class="cropped">
+                            <div class="desc">A Bela e a Fera</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=cinderela">
+                            <img src="img/classico6.jpg" alt="Cinderela" class="cropped">
+                            <div class="desc">Cinderela</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=bambi">
+                            <img src="img/classico7.jpg" alt="Bambi" class="cropped">
+                            <div class="desc">Bambi</div>
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="btnright" data-carrossel="classicos">
+                    <img src="img/seta-direita.png" alt="Seta direita" class="botao__seta">
+                </button>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: MARVEL -->
+        <section class="container">
+            <h2 class="container__texto">Marvel</h2>
+
+            <div class="carrossel">
+                <button class="btnleft" data-carrossel="marvel">
+                    <img src="img/seta-esquerda.png" alt="Seta esquerda" class="botao__seta">
+                </button>
+
+                <ul class="container__lista" data-lista="marvel">
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=avengers">
+                            <img src="img/marvel1.jpg" alt="Avengers" class="cropped">
+                            <div class="desc">Vingadores: Ultimato</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=spiderman">
+                            <img src="img/marvel2.jpg" alt="Spider-Man" class="cropped">
+                            <div class="desc">Homem-Aranha</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=pantera">
+                            <img src="img/marvel3.jpg" alt="Black Panther" class="cropped">
+                            <div class="desc">Pantera Negra</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=thor">
+                            <img src="img/marvel4.jpg" alt="Thor" class="cropped">
+                            <div class="desc">Thor</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=doctrostranho">
+                            <img src="img/marvel5.jpg" alt="Doctor Strange" class="cropped">
+                            <div class="desc">Doutor Estranho</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=guardioes">
+                            <img src="img/marvel6.jpg" alt="Guardians" class="cropped">
+                            <div class="desc">Guardiões da Galáxia</div>
+                        </a>
+                    </li>
+
+                    <li class="container__video carrossel_item">
+                        <a href="filme1.html?id=capitamarvel">
+                            <img src="img/marvel7.jpg" alt="Captain Marvel" class="cropped">
+                            <div class="desc">Capitã Marvel</div>
+                        </a>
+                    </li>
+                </ul>
+
+                <button class="btnright" data-carrossel="marvel">
+                    <img src="img/seta-direita.png" alt="Seta direita" class="botao__seta">
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p class="rodape__texto">© 2025 Disney+ Clone - Projeto Educacional</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
